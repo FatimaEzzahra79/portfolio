@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Fatima Ezzahra;Hibat Allah;;;
+FN:Hibat Allah Fatima Ezzahra
+TITLE:Développeuse Full-Stack & Mobile
+ORG:ESTO Ouarzazate
+EMAIL;type=INTERNET;type=WORK:fatimzahra.hibat.allah@gmail.com
+TEL;type=CELL:+212708790600
+ADR;type=WORK:;;Ouarzazate;;;Maroc
+URL:https://linkedin.com/in/hibat-allah-fatima-ezzahra
+URL;type=GitHub:https://github.com/HibatAllah-EZ
+NOTE:Étudiante en génie logiciel. Recherche stage PFE de 2 mois à Rabat ou Casablanca dès avril 2027.
+X-SOCIALPROFILE;type=linkedin:https://linkedin.com/in/hibat-allah-fatima-ezzahra
+END:VCARD

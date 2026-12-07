@@ -1,0 +1,5 @@
+# Uniformise les fins de ligne entre Windows et GitHub.
+* text=auto eol=lf
+*.pdf binary
+*.jpg binary
+*.vcf text eol=lf

@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hibat Allah Fatima Ezzahra — Développeuse Full-Stack & Mobile</title>
+  <meta name="description" content="Portfolio de Hibat Allah Fatima Ezzahra, étudiante en génie logiciel (DUT CDL) à l'ESTO Ouarzazate. Développement full-stack, mobile et systèmes IoT. Stage PFE à Rabat ou Casablanca dès avril 2027." />
+  <meta name="theme-color" content="#0b0d12" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Hibat Allah Fatima Ezzahra" />
+  <meta property="og:title" content="Hibat Allah Fatima Ezzahra — Développeuse Full-Stack" />
+  <meta property="og:description" content="Étudiante en génie logiciel · Full-Stack &amp; IoT. Stage PFE de 2 mois à Rabat ou Casablanca dès avril 2027." />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Hibat Allah Fatima Ezzahra — Développeuse Full-Stack &amp; Mobile" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hibat Allah Fatima Ezzahra — Développeuse Full-Stack" />
+  <meta name="twitter:description" content="Stage PFE de 2 mois à Rabat ou Casablanca dès avril 2027. Full-stack, mobile &amp; IoT." />
+  <meta name="twitter:image" content="assets/og-image.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%237c5cff'/%3E%3Ctext x='50' y='68' font-family='Arial,sans-serif' font-size='46' font-weight='bold' fill='white' text-anchor='middle'%3EHF%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="alternate" hreflang="fr" href="./" />
+  <link rel="alternate" hreflang="en" href="en/" />
+  <link rel="alternate" hreflang="x-default" href="./" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hibat Allah Fatima Ezzahra",
+    "givenName": "Hibat Allah",
+    "familyName": "Fatima Ezzahra",
+    "jobTitle": "Développeuse Full-Stack & Mobile",
+    "description": "Étudiante en 2e année DUT Conception & Développement de Logiciels à l'ESTO Ouarzazate. Recherche un stage PFE de 2 mois à Rabat ou Casablanca dès avril 2027.",
+    "email": "mailto:fatimzahra.hibat.allah@gmail.com",
+    "telephone": "+212708790600",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ouarzazate",
+      "addressCountry": "MA"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "ESTO Ouarzazate"
+    },
+    "knowsLanguage": [
+      { "@type": "Language", "name": "Arabe" },
+      { "@type": "Language", "name": "Français" },
+      { "@type": "Language", "name": "Anglais" }
+    ],
+    "knowsAbout": [
+      "Node.js", "Express", "MySQL", "Tailwind CSS", "JavaScript",
+      "Java", "Python", "UML", "API REST", "Arduino", "ESP32", "Linux", "IoT"
+    ],
+    "sameAs": [
+      "https://github.com/HibatAllah-EZ",
+      "https://linkedin.com/in/hibat-allah-fatima-ezzahra"
+    ],
+    "seeks": {
+      "@type": "Demand",
+      "name": "Stage PFE de 2 mois à Rabat ou Casablanca, dès avril 2027"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="site-header" id="header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a href="#accueil" class="brand">
+        <span class="brand-mark">HF</span>
+        <span class="brand-text">Hibat Allah<span class="brand-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil" class="nav-link">Accueil</a></li>
+        <li><a href="#apropos" class="nav-link">À propos</a></li>
+        <li><a href="#competences" class="nav-link">Compétences</a></li>
+        <li><a href="#experience" class="nav-link">Expérience</a></li>
+        <li><a href="#projets" class="nav-link">Projets</a></li>
+        <li><a href="#formation" class="nav-link">Formation</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Me contacter</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="lang-switch" href="en/" hreflang="en" lang="en" aria-label="Switch to English version">EN</a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Changer de thème" title="Changer de thème">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="accueil">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="grid-overlay"></span>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="badge availability">
+            <span class="pulse" aria-hidden="true"></span>
+            Stage PFE 2027 · Rabat / Casablanca
+          </p>
+
+          <h1>
+            Bonjour, je suis <span class="gradient-text">Hibat Allah</span><br />
+            <span class="hero-role" id="roleText" data-roles="Développeuse Full-Stack|Étudiante en Génie Logiciel|Passionnée d'IoT &amp; Systèmes|Créatrice d'applications web" aria-live="polite">Développeuse Full-Stack</span>
+          </h1>
+
+          <p class="hero-desc">
+            Actuellement en 2<sup>e</sup> année DUT <strong>Conception &amp; Développement de Logiciels</strong> à l'ESTO Ouarzazate,
+            je conçois des applications web et mobiles, du modèle de données à l'interface,
+            avec une appétence particulière pour les systèmes embarqués et l'IoT.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projets" class="btn btn-primary">
+              Découvrir mes projets
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="assets/CV_Hibat_Allah_Fatima_Ezzahra.pdf" class="btn btn-ghost" download="CV_Hibat_Allah_Fatima_Ezzahra.pdf">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>
+              Télécharger le CV
+            </a>
+          </div>
+          <a class="file-link" href="cv.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7M21 3l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg>
+            Consulter le CV en ligne
+          </a>
+
+          <ul class="hero-meta">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Ouarzazate, Maroc
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+              Mobilité : Rabat / Casablanca
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>
+              Disponible dès avril 2027
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <span class="portrait-halo" aria-hidden="true"></span>
+
+          <div class="portrait-frame">
+            <img
+              src="assets/photo.jpg"
+              alt="Portrait de Hibat Allah Fatima Ezzahra"
+              width="720"
+              height="900"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+
+          <div class="status-card">
+            <span class="status-ico" aria-hidden="true"><span class="pulse"></span></span>
+            <span class="status-text">
+              <strong>Disponible</strong>
+              <span>Stage PFE · Rabat / Casablanca</span>
+            </span>
+          </div>
+
+          <span class="float-chip chip-node" aria-hidden="true">Node.js</span>
+          <span class="float-chip chip-mysql" aria-hidden="true">MySQL</span>
+          <span class="float-chip chip-esp" aria-hidden="true">ESP32</span>
+        </div>
+      </div>
+
+      <a href="#apropos" class="scroll-hint" aria-label="Défiler vers la section à propos">
+        <span class="mouse"></span>
+        <span class="mono">scroll</span>
+      </a>
+    </section>
+
+    <!-- ================= À PROPOS ================= -->
+    <section class="section" id="apropos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">01 — À propos</span>
+          <h2>Du code, de la rigueur<br />et beaucoup de curiosité</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Passionnée par le développement <strong>full-stack</strong> et les <strong>systèmes embarqués</strong>,
+              j'aime transformer un besoin métier en une application concrète, robuste et agréable à utiliser.
+            </p>
+            <p>
+              Mon stage chez <strong>NOMAC – Centrale NOOR III</strong> m'a permis de concevoir et de déployer
+              sur site une application de gestion des permis IN/OUT : modélisation UML, API REST, base MySQL,
+              interface responsive et exports PDF/Excel. Une expérience terrain qui m'a appris autant
+              la technique que la valeur d'un livrable fiable.
+            </p>
+            <p>
+              Aujourd'hui, je cherche un <strong>stage de fin d'études (PFE)</strong> de 2 mois à partir
+              d'avril 2027, à <strong>Rabat ou Casablanca</strong>, où je pourrai contribuer à un produit réel
+              tout en continuant d'apprendre.
+            </p>
+
+            <div class="about-tags">
+              <span>Full-Stack</span><span>IoT</span><span>UML</span><span>API REST</span><span>Agile</span>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card reveal">
+              <span class="stat-number" data-count="3" data-suffix="+">3+</span>
+              <span class="stat-label">Projets réalisés</span>
+            </div>
+            <div class="stat-card reveal">
+              <span class="stat-number" data-count="8" data-suffix="+">8+</span>
+              <span class="stat-label">Technologies maîtrisées</span>
+            </div>
+            <div class="stat-card reveal">
+              <span class="stat-number" data-count="2" data-suffix=" mois">2 mois</span>
+              <span class="stat-label">d'expérience terrain</span>
+            </div>
+            <div class="stat-card reveal">
+              <span class="stat-number" data-count="3" data-suffix="">3</span>
+              <span class="stat-label">Langues parlées</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMPÉTENCES ================= -->
+    <section class="section section-alt" id="competences">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">02 — Compétences</span>
+          <h2>Ma boîte à outils</h2>
+          <p class="section-sub">Les technologies avec lesquelles je construis, du prototype à la mise en production.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3M21 16v3a2 2 0 0 1-2 2h-3"/><path d="m8 12 3 3 5-6"/></svg></div>
+            <h3>Langages</h3>
+            <ul class="chips">
+              <li>Python</li><li>Java</li><li>JavaScript</li><li>SQL</li><li>C</li><li>Bash</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 13h4"/></svg></div>
+            <h3>Front-end</h3>
+            <ul class="chips">
+              <li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Responsive</li><li>Angular <em>(en cours)</em></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v10H4z"/><path d="M7 11h4M7 14h7M17 11h.01"/></svg></div>
+            <h3>Back-end</h3>
+            <ul class="chips">
+              <li>Node.js</li><li>Express</li><li>API REST</li><li>Authentification</li><li>Spring Boot <em>(en cours)</em></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+            <h3>Bases de données</h3>
+            <ul class="chips">
+              <li>MySQL</li><li>MongoDB</li><li>MCD / MLD / MPD</li><li>Requêtes optimisées</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></div>
+            <h3>Systèmes &amp; IoT</h3>
+            <ul class="chips">
+              <li>Linux</li><li>Arduino</li><li>ESP32</li><li>MQTT</li><li>Cisco Packet Tracer</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 21l-9.7-9.7a4 4 0 0 1-5-5L3 3l3.3 3.3"/></svg></div>
+            <h3>Outils &amp; Méthodes</h3>
+            <ul class="chips">
+              <li>Git / GitHub</li><li>VS Code</li><li>StarUML</li><li>Draw.io</li><li>PowerShell</li><li>Ngrok</li><li>Agile / Scrum</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="soft-skills reveal">
+          <h3>Compétences transversales</h3>
+          <ul>
+            <li><span>◆</span> Adaptabilité</li>
+            <li><span>◆</span> Rigueur</li>
+            <li><span>◆</span> Autonomie</li>
+            <li><span>◆</span> Gestion de projet</li>
+            <li><span>◆</span> Relationnel</li>
+            <li><span>◆</span> Organisation d'événements</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPÉRIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">03 — Expérience</span>
+          <h2>Une première expérience<br />sur le terrain</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <span class="pill">Stage d'initiation</span>
+                <span class="pill pill-soft">Juillet — Août 2026</span>
+              </div>
+              <h3>Développeuse Full-Stack <span class="muted">· NOMAC (ACWA Operations)</span></h3>
+              <p class="timeline-place">Centrale NOOR III — Ouarzazate, Maroc</p>
+              <p>
+                Conception et développement d'une application web de gestion des entrées et sorties
+                des permis et substances (IN &amp; OUT), déployée et utilisée sur le site.
+              </p>
+              <ul class="feature-list">
+                <li>Application fonctionnelle, sécurisée et entièrement traçable</li>
+                <li>API REST avec Node.js / Express et base MySQL de 6 tables relationnelles</li>
+                <li>Authentification, upload de photos, exports Excel/PDF, recherche et filtrage</li>
+                <li>Automatisation : sauvegardes PowerShell, lancement Batch, tunnel Ngrok</li>
+              </ul>
+              <ul class="chips chips-inline">
+                <li>Node.js</li><li>Express</li><li>MySQL</li><li>Tailwind CSS</li><li>UML</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <span class="pill pill-soft">2026 — Aujourd'hui</span>
+              </div>
+              <h3>Membre active <span class="muted">· Vie associative</span></h3>
+              <p class="timeline-place">Club Level UP ESTO &amp; L.A.D.S — Département IT</p>
+              <p>
+                Organisation d'activités sociales et gestion de la communication visuelle.
+                Contribution à l'organisation de la journée d'intégration de l'ESTO (octobre 2026).
+              </p>
+              <ul class="chips chips-inline">
+                <li>Communication</li><li>Événementiel</li><li>Travail d'équipe</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJETS ================= -->
+    <section class="section section-alt" id="projets">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">04 — Projets</span>
+          <h2>Ce que j'ai construit</h2>
+          <p class="section-sub">Des projets complets, de la modélisation UML au déploiement.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal featured">
+            <div class="project-visual visual-nomac" aria-hidden="true">
+              <div class="mock-window">
+                <div class="mock-bar"><span></span><span></span><span></span></div>
+                <div class="mock-body">
+                  <div class="mock-side"></div>
+                  <div class="mock-main">
+                    <div class="mock-row"><span></span><span></span></div>
+                    <div class="mock-row"><span></span><span></span></div>
+                    <div class="mock-row"><span></span><span></span></div>
+                    <div class="mock-chart"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">01</span>
+                <span class="pill pill-soft">Projet phare</span>
+              </div>
+              <h3>Gestion des permis IN &amp; OUT</h3>
+              <p class="project-sub">NOMAC / Centrale NOOR III</p>
+              <p>
+                Application web complète pour tracer les entrées et sorties de permis et de substances
+                sur un site industriel. Conçue seule, de l'analyse des besoins à la mise en production.
+              </p>
+              <ul class="project-meta">
+                <li><strong>Rôle</strong> Conception &amp; développement</li>
+                <li><strong>Durée</strong> 2 mois</li>
+                <li><strong>Statut</strong> Déployé</li>
+              </ul>
+              <ul class="feature-list compact">
+                <li>Modélisation UML : cas d'utilisation, séquence, modèle relationnel</li>
+                <li>API REST, 6 tables MySQL, interface Tailwind responsive</li>
+                <li>Exports PDF/Excel, upload photos, recherche et filtres</li>
+              </ul>
+              <ul class="chips chips-inline">
+                <li>Node.js</li><li>Express</li><li>MySQL</li><li>Tailwind</li><li>UML</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-taskflow" aria-hidden="true">
+              <div class="mock-kanban">
+                <div class="kanban-col"><span class="kanban-head"></span><span class="kanban-card"></span><span class="kanban-card short"></span></div>
+                <div class="kanban-col"><span class="kanban-head"></span><span class="kanban-card"></span></div>
+                <div class="kanban-col"><span class="kanban-head"></span><span class="kanban-card short"></span><span class="kanban-card"></span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">02</span>
+                <span class="pill pill-soft">Java</span>
+              </div>
+              <h3>TaskFlow</h3>
+              <p class="project-sub">Gestion de tâches &amp; collaboration</p>
+              <p>
+                Application de gestion de tâches structurée autour d'une architecture propre et
+                de diagrammes UML, avec une documentation technique complète.
+              </p>
+              <ul class="project-meta">
+                <li><strong>Rôle</strong> Conception &amp; développement</li>
+                <li><strong>Période</strong> Avril — Mai 2026</li>
+                <li><strong>Statut</strong> Terminé</li>
+              </ul>
+              <ul class="feature-list compact">
+                <li>Design Pattern <em>Strategy</em> pour des notifications dynamiques</li>
+                <li>Diagrammes de cas d'utilisation, classe, séquence et activité</li>
+                <li>Documentation Javadoc &amp; spécification Swagger</li>
+              </ul>
+              <ul class="chips chips-inline">
+                <li>Java</li><li>UML</li><li>Design Patterns</li><li>Git</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-sif" aria-hidden="true">
+              <div class="mock-medical">
+                <div class="cross"></div>
+                <div class="mock-lines"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">03</span>
+                <span class="pill pill-soft">Web</span>
+              </div>
+              <h3>Site de gestion hospitalière SIF</h3>
+              <p class="project-sub">Application web responsive</p>
+              <p>
+                Interface moderne et responsive pour la gestion hospitalière, pensée pour
+                rester lisible et fluide sur tous les écrans.
+              </p>
+              <ul class="project-meta">
+                <li><strong>Rôle</strong> UI &amp; modélisation</li>
+                <li><strong>Période</strong> Janvier 2026</li>
+                <li><strong>Statut</strong> Terminé</li>
+              </ul>
+              <ul class="feature-list compact">
+                <li>UI responsive en HTML5, CSS3 et JavaScript</li>
+                <li>Modélisation de la base via des diagrammes de classe UML</li>
+                <li>Approche mobile-first et accessibilité</li>
+              </ul>
+              <ul class="chips chips-inline">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>UML</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-cta reveal">
+          <a href="https://github.com/HibatAllah-EZ" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 20 4.8 4.9 4.9 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A4.9 4.9 0 0 0 5 4.8a5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V22"/></svg>
+            Voir mon GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FORMATION ================= -->
+    <section class="section" id="formation">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">05 — Formation</span>
+          <h2>Apprendre, encore et toujours</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="edu-list">
+            <article class="edu-item reveal">
+              <span class="edu-year">2025 — 2027</span>
+              <h3>DUT Conception &amp; Développement de Logiciels</h3>
+              <p class="edu-school">ESTO — Ouarzazate</p>
+              <p>2<sup>e</sup> année · Génie logiciel, bases de données, développement web &amp; mobile, systèmes.</p>
+            </article>
+
+            <article class="edu-item reveal">
+              <span class="edu-year">2025</span>
+              <h3>Baccalauréat Sciences Physiques</h3>
+              <p class="edu-school">Lycée Chahid Molay Taiebe Ben Molay Lkbir — Jorf</p>
+              <p>Mention <strong>Assez Bien</strong>.</p>
+            </article>
+          </div>
+
+          <div class="certs reveal">
+            <h3 class="certs-title">Certifications &amp; formations</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-dot"></span>
+                <div>
+                  <strong>Artificial Intelligence &amp; Machine Learning</strong>
+                  <span>Workshop intensif animé par Zakaria El Hariri</span>
+                </div>
+              </li>
+              <li>
+                <span class="cert-dot"></span>
+                <div>
+                  <strong>SkillQuest — Generative AI Literacy</strong>
+                  <span>Simplilearn</span>
+                </div>
+              </li>
+              <li>
+                <span class="cert-dot"></span>
+                <div>
+                  <strong>Webinar MINDSET 4.0</strong>
+                  <span>L.A.D.S — Certificat de participation</span>
+                </div>
+              </li>
+              <li>
+                <span class="cert-dot"></span>
+                <div>
+                  <strong>Attestation de remerciement</strong>
+                  <span>ESTO Ouarzazate · Octobre 2026</span>
+                </div>
+              </li>
+              <li class="cert-soon">
+                <span class="cert-dot"></span>
+                <div>
+                  <strong>Certifications Cisco / Coursera</strong>
+                  <span>En cours d'obtention</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="languages reveal">
+          <h3>Langues</h3>
+          <div class="lang-grid">
+            <div class="lang">
+              <div class="lang-top"><span>Arabe</span><span class="muted">Langue maternelle</span></div>
+              <div class="lang-bar"><span style="--level: 100%"></span></div>
+            </div>
+            <div class="lang">
+              <div class="lang-top"><span>Français</span><span class="muted">Courant</span></div>
+              <div class="lang-bar"><span style="--level: 90%"></span></div>
+            </div>
+            <div class="lang">
+              <div class="lang-top"><span>Anglais</span><span class="muted">B2 — Intermédiaire avancé</span></div>
+              <div class="lang-bar"><span style="--level: 70%"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="section-kicker">06 — Contact</span>
+          <h2>Travaillons ensemble</h2>
+          <p>
+            Je recherche un <strong>stage de fin d'études (PFE) de 2 mois</strong>,
+            à <strong>Rabat ou Casablanca</strong>, à partir d'avril 2027.
+            Si mon profil correspond à votre besoin, écrivez-moi : je réponds rapidement.
+          </p>
+
+          <ul class="role-facts">
+            <li><span>Stage</span><strong>PFE · 2 mois</strong></li>
+            <li><span>Début</span><strong>Avril 2027</strong></li>
+            <li><span>Lieu</span><strong>Rabat / Casablanca</strong></li>
+            <li><span>Domaines</span><strong>Full-stack · IoT</strong></li>
+          </ul>
+
+          <div class="contact-actions">
+            <a href="mailto:fatimzahra.hibat.allah@gmail.com" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              M'écrire un email
+            </a>
+            <a href="assets/CV_Hibat_Allah_Fatima_Ezzahra.pdf" class="btn btn-ghost" download="CV_Hibat_Allah_Fatima_Ezzahra.pdf">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg>
+              Télécharger le CV
+            </a>
+          </div>
+          <a class="file-link centered" href="cv.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7M21 3l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg>
+            Consulter le CV en ligne
+          </a>
+
+          <div class="contact-columns">
+            <div class="contact-details">
+              <h3>Coordonnées directes</h3>
+              <ul class="contact-info contact-info-stack">
+                <li>
+                  <a href="mailto:fatimzahra.hibat.allah@gmail.com">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                    fatimzahra.hibat.allah@gmail.com
+                  </a>
+                </li>
+                <li>
+                  <a href="tel:+212708790600">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+                    +212 708 790 600
+                  </a>
+                </li>
+                <li>
+                  <span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Ouarzazate · Mobilité Rabat / Casablanca
+                  </span>
+                </li>
+              </ul>
+
+              <div class="contact-quick">
+                <button class="btn btn-soft btn-sm" id="copyEmail" type="button" data-email="fatimzahra.hibat.allah@gmail.com">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  Copier l'email
+                </button>
+                <a class="btn btn-soft btn-sm" href="https://wa.me/212708790600?text=Bonjour%20Hibat%20Allah%2C%20je%20vous%20contacte%20au%20sujet%20d%27un%20stage%20PFE." target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.3-5.2A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 8.2c.2-.4.4-.4.6-.4h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.1-.2.3-.1.5.4.8 1.5 1.9 2.4 2.3.2.1.4 0 .5-.1l.5-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .6-.6 1.3-1.2 1.4-.8.2-1.9 0-3.3-.6a10.8 10.8 0 0 1-4.7-4.7c-.5-1.2-.5-2.2-.2-2.9z"/></svg>
+                  WhatsApp
+                </a>
+                <a class="btn btn-soft btn-sm" href="assets/hibat-allah.vcf" download="Hibat_Allah_Fatima_Ezzahra.vcf">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+                  Ajouter au contact
+                </a>
+              </div>
+
+              <div class="socials">
+                <a href="https://github.com/HibatAllah-EZ" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 20 4.8 4.9 4.9 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A4.9 4.9 0 0 0 5 4.8a5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V22"/></svg>
+                </a>
+                <a href="https://linkedin.com/in/hibat-allah-fatima-ezzahra" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="mailto:fatimzahra.hibat.allah@gmail.com" aria-label="Email">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                </a>
+              </div>
+
+              <p class="contact-note">
+                Un message avec le poste, la durée et la date de démarrage me permet de répondre plus vite.
+                Je réponds par email dans les meilleurs délais.
+              </p>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <h3>Écrire à Hibat Allah</h3>
+
+              <div class="form-row">
+                <label for="cName">Nom du contact
+                  <input id="cName" name="name" type="text" autocomplete="name" placeholder="Prénom et nom" required />
+                </label>
+                <label for="cEmail">Email professionnel
+                  <input id="cEmail" name="email" type="email" autocomplete="email" placeholder="nom@entreprise.com" required />
+                </label>
+              </div>
+
+              <label for="cSubject">Objet
+                <select id="cSubject" name="subject">
+                  <option>Proposition de stage PFE — Rabat / Casablanca</option>
+                  <option>Proposition d'alternance / de stage</option>
+                  <option>Mission freelance / projet</option>
+                  <option>Autre demande</option>
+                </select>
+              </label>
+
+              <label for="cMessage">Message
+                <textarea id="cMessage" name="message" rows="4" placeholder="Entreprise, poste proposé, durée, période…" required></textarea>
+              </label>
+
+              <button class="btn btn-primary" type="submit">
+                Envoyer le message
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>
+              </button>
+
+              <p class="form-note">
+                Ce formulaire s'adresse aux entreprises et aux recruteurs : le bouton ouvre votre
+                messagerie avec un message prérempli qui m'est adressé. Vous pouvez aussi écrire
+                directement à <a href="mailto:fatimzahra.hibat.allah@gmail.com">fatimzahra.hibat.allah@gmail.com</a>.
+              </p>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Hibat Allah Fatima Ezzahra — Conçu et codé avec soin.</p>
+      <a href="#accueil" class="back-top" aria-label="Haut de page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        Haut de page
+      </a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
