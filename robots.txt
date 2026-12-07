@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 # Portfolio — Hibat Allah Fatima Ezzahra
+Sitemap: https://hibat-allah-fatima-ezzahra.netlify.app/sitemap.xml

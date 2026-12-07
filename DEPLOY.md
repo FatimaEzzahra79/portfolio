@@ -1,5 +1,7 @@
 # Mise en ligne — Portfolio Hibat Allah
 
+**Site en ligne :** <https://hibat-allah-fatima-ezzahra.netlify.app/>
+
 Le site est 100 % statique : aucun build, aucune dépendance à installer.
 Il suffit de publier le dossier `Portfolio_HibatAllah/` tel quel.
 
@@ -67,22 +69,17 @@ URL : `https://<utilisateur>.github.io/<depot>/`
 
 ## Après la mise en ligne — à faire une fois
 
-1. **URL absolue pour le partage (important)**
-   Les balises `og:image` et `twitter:image` utilisent un chemin relatif
-   (`assets/og-image.jpg`). LinkedIn, WhatsApp et X exigent une URL absolue.
-   Dans `index.html` et `en/index.html`, remplacer :
+1. **URL absolue pour le partage (fait ✅)**
+   Les balises `og:image` / `twitter:image`, `og:url`, `<link rel="canonical">`
+   et les `hreflang` utilisent déjà l'URL finale
+   `https://hibat-allah-fatima-ezzahra.netlify.app`.
+   Si le domaine change (domaine perso, renommage Netlify), remplacer cette
+   chaîne partout :
 
-   ```html
-   <meta property="og:image" content="assets/og-image.jpg" />
+   ```bash
+   # vérifier qu'il ne reste aucune ancienne URL
+   grep -rn "netlify.app" *.html en/*.html robots.txt sitemap.xml
    ```
-
-   par :
-
-   ```html
-   <meta property="og:image" content="https://VOTRE-DOMAINE/assets/og-image.jpg" />
-   ```
-
-   Idem pour `twitter:image` (et `../assets/og-image.jpg` côté `en/`).
 
 2. **Tester le partage**
    - LinkedIn : <https://www.linkedin.com/post-inspector/>

@@ -4,6 +4,8 @@ Portfolio bilingue (français / anglais) en HTML / CSS / JavaScript, sans framew
 Design sombre par défaut (mode clair inclus), responsive du mobile au grand écran,
 animations au défilement et CV web imprimable.
 
+**En ligne :** <https://hibat-allah-fatima-ezzahra.netlify.app/>
+
 ## Aperçu
 
 - **Hero** : portrait, disponibilité stage PFE (2 mois, Rabat / Casablanca, avril 2027), CV téléchargeable
@@ -35,6 +37,8 @@ Portfolio_HibatAllah/
 │   ├── og-image.jpg            # image de partage 1200 × 630
 │   └── hibat-allah.vcf         # contact prêt à importer
 ├── robots.txt
+├── sitemap.xml                 # 4 URLs (FR, EN, CV FR, CV EN)
+├── netlify.toml                # publication statique + en-têtes
 └── DEPLOY.md                   # guide de mise en ligne
 ```
 
